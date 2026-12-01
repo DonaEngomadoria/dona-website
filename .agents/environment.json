@@ -1,0 +1,9 @@
+{
+  "install": "npm install -g --no-fund --no-audit htmlhint prettier",
+  "terminals": [
+    {
+      "name": "Dev Server",
+      "command": "python3 -m http.server 8000"
+    }
+  ]
+}
